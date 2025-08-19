@@ -16,7 +16,7 @@ export function CalculatorButton({
   className,
 }: CalculatorButtonProps) {
   const baseClasses =
-    'h-16 text-2xl font-semibold rounded-lg transition-transform duration-100 ease-in-out active:scale-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background';
+    'h-14 sm:h-16 text-xl sm:text-2xl font-semibold rounded-lg transition-transform duration-100 ease-in-out active:scale-95 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background';
 
   const variantClasses = {
     primary: 'bg-primary text-primary-foreground hover:bg-primary/90',

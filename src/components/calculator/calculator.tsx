@@ -151,8 +151,8 @@ export function Calculator() {
 
   return (
     <Card className="w-full max-w-sm rounded-2xl shadow-lg overflow-hidden">
-      <CardContent className="p-4 space-y-4">
-        <div className="flex justify-between items-center">
+      <CardContent className="p-2 sm:p-4 space-y-2 sm:space-y-4">
+        <div className="flex justify-between items-center px-2">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
