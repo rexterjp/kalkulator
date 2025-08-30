@@ -28,7 +28,7 @@ export default function RootLayout({
           {children}
           <Toaster />
           <footer className="py-4 text-center text-sm text-muted-foreground">
-            Made by Candra Pramudya Arunita
+            Made By Tasya Rosyalita
           </footer>
         </ThemeProvider>
       </body>
